@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**26** solved · 12 problems · 0 labs · 3 math · 11 intuition
+**27** solved · 12 problems · 0 labs · 3 math · 12 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -48,6 +48,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-26 | [solution](intuition/match-score-match-score) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-26 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
 | [Walk downhill](https://www.deep-ml.com/intuition/walk-downhill) | easy | 2026-12-29 | [solution](intuition/walk-downhill-walk-downhill) |
+| [Who did better?](https://www.deep-ml.com/intuition/who-did-better) | easy | 2026-12-29 | [solution](intuition/who-did-better-who-did-better) |
 
 ---
 
