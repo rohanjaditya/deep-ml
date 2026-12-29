@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**24** solved · 12 problems · 0 labs · 3 math · 9 intuition
+**25** solved · 12 problems · 0 labs · 3 math · 10 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -39,6 +39,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [As the crow flies](https://www.deep-ml.com/intuition/as-the-crow-flies) | easy | 2026-12-26 | [solution](intuition/as-the-crow-flies-as-the-crow-flies) |
 | [Average growth](https://www.deep-ml.com/intuition/average-growth) | easy | 2026-12-26 | [solution](intuition/average-growth-average-growth) |
+| [Average on the go](https://www.deep-ml.com/intuition/running-average) | easy | 2026-12-29 | [solution](intuition/running-average-average-on-the-go) |
 | [Average speed](https://www.deep-ml.com/intuition/average-speed) | easy | 2026-12-29 | [solution](intuition/average-speed-average-speed) |
 | [Every user, every movie](https://www.deep-ml.com/intuition/every-user-every-movie) | easy | 2026-12-26 | [solution](intuition/every-user-every-movie-every-user-every-movie) |
 | [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2026-12-26 | [solution](intuition/grade-calculator-grade-calculator) |
