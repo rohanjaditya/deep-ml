@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T21:12:01.123Z",
+  "generated_at": "2026-12-30T21:23:22.099Z",
   "items": {
     "problem:121": {
       "kind": "problem",
@@ -641,6 +641,19 @@
       "path": "math/0014-orthogonality-and-projections",
       "first_solved_at": "2026-12-30T21:11:56.846Z",
       "last_pushed_at": "2026-12-30T21:11:56.846Z"
+    },
+    "intuition:line-of-best-fit": {
+      "kind": "intuition",
+      "id": "line-of-best-fit",
+      "title": "Through the cloud",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/line-of-best-fit",
+      "path": "intuition/line-of-best-fit-through-the-cloud",
+      "first_solved_at": "2026-12-30T21:23:17.730Z",
+      "last_pushed_at": "2026-12-30T21:23:17.730Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
