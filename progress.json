@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T20:49:16.574Z",
+  "generated_at": "2026-12-30T20:57:23.173Z",
   "items": {
     "problem:121": {
       "kind": "problem",
@@ -547,6 +547,17 @@
       "last_pushed_at": "2026-12-30T20:49:12.338Z",
       "language": "python",
       "lines": 8
+    },
+    "math:21": {
+      "kind": "math",
+      "id": "21",
+      "title": "Common Distributions I: Bernoulli, Binomial, Uniform",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/21",
+      "path": "math/0021-common-distributions-i-bernoulli-binomial-uniform",
+      "first_solved_at": "2026-12-30T20:57:18.588Z",
+      "last_pushed_at": "2026-12-30T20:57:18.588Z"
     }
   }
 }
