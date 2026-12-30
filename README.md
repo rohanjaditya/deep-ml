@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**46** solved · 17 problems · 0 labs · 7 math · 22 intuition
+**47** solved · 17 problems · 0 labs · 7 math · 23 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -55,6 +55,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Every user, every movie](https://www.deep-ml.com/intuition/every-user-every-movie) | easy | 2026-12-26 | [solution](intuition/every-user-every-movie-every-user-every-movie) |
 | [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2026-12-26 | [solution](intuition/grade-calculator-grade-calculator) |
 | [How many heads?](https://www.deep-ml.com/intuition/how-many-heads) | easy | 2026-12-30 | [solution](intuition/how-many-heads-how-many-heads) |
+| [How much does it stretch?](https://www.deep-ml.com/intuition/how-much-stretch) | easy | 2026-12-30 | [solution](intuition/how-much-stretch-how-much-does-it-stretch) |
 | [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-12-29 | [solution](intuition/how-spread-out-how-spread-out) |
 | [How sure is the average?](https://www.deep-ml.com/intuition/how-sure) | easy | 2026-12-29 | [solution](intuition/how-sure-how-sure-is-the-average) |
 | [Invent the score](https://www.deep-ml.com/intuition/invent-the-score) | easy | 2026-12-26 | [solution](intuition/invent-the-score-invent-the-score) |
