@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**36** solved · 13 problems · 0 labs · 4 math · 19 intuition
+**37** solved · 13 problems · 0 labs · 4 math · 20 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -52,6 +52,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Invent the score](https://www.deep-ml.com/intuition/invent-the-score) | easy | 2026-12-26 | [solution](intuition/invent-the-score-invent-the-score) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-26 | [solution](intuition/match-score-match-score) |
 | [Odd one out](https://www.deep-ml.com/intuition/odd-one-out) | easy | 2026-12-29 | [solution](intuition/odd-one-out-odd-one-out) |
+| [Same birthday in the room](https://www.deep-ml.com/intuition/same-birthday) | easy | 2026-12-30 | [solution](intuition/same-birthday-same-birthday-in-the-room) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-26 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
 | [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-12-29 | [solution](intuition/the-shadow-the-shadow) |
 | [Two thermometers](https://www.deep-ml.com/intuition/two-thermometers) | easy | 2026-12-29 | [solution](intuition/two-thermometers-two-thermometers) |
